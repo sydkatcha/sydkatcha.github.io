@@ -6,7 +6,7 @@ body {
 
 * {
     padding: 0px;
-    margin: 0px:
+    margin: 0px;
 }
 
 a {
@@ -99,6 +99,10 @@ a {
 .art-design-body {
     font-size: 15px;
     font-weight: light;
+}
+
+.art-design-text {
+    margin: 0px;
     padding: 0rem 5rem;
 }
 
@@ -115,7 +119,6 @@ a {
     .work {
         display:flex;
         flex-direction: column;
-        margin: 1rem;
     }
             .work-image {
                 display: flex;
@@ -294,10 +297,9 @@ a {
             }
 
     .block-columns {
-    background-color:;
-    display: flex;
-    flex-direction: column;
-    align-items: start;
+        display: flex;
+        flex-direction: column;
+        align-items: start;
     }
         .block-row1 {
             display: flex;
@@ -405,12 +407,34 @@ a {
             .block-d5 {
                 width: 25%;
             }
+    
+    .art-design {
+        font-size: 48px;
+        font-weight: 600;
+        padding: none;
+        line-height: 1;
+        text-align: center;
+        }
+
+    .art-design-body {
+        font-size: 15px;
+        font-weight: light;
+        }
+    
+    .art-design-text {
+        margin: 0px;
+        padding: 2rem 2rem;
+    }
+
+    .scraps {
+        max-width: 90%;
+        padding: 2rem;
+    }
 
     .work-page {
         display: flex;
         flex-direction: column;
-        padding: 0rem 1rem;
-        gap: 0rem;
+        padding: 0rem 0rem;
         align-items: center;
     }
         .work {
@@ -419,18 +443,24 @@ a {
             justify-content: center;
             width: 100%;
         }
+        .home-work {
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+        }
             .work-image {
                 display: flex;
                 flex-direction: row;
-                width: 35rem;
-                height: inherit;
+                width: 40%;
             }
             .work-text {
                 display: flex;
                 flex-direction: column;
+                justify-content: center;
                 align-items: start;
                 padding: 4rem;
                 gap: 1rem;
+                width: 60%;
             }
                 .work-text-title {
                     font-size: 32px;
@@ -449,4 +479,28 @@ a {
                     font-size: 16px;
                     font-weight: light;
                 }
+    .footer {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 2rem 0 0 0;
+        gap: 2rem;
+    }
+    .footer-pages {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .footer-socials-container {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+    }
+    .name-and-copyright {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: none;
+    }
+
 }
