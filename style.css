@@ -448,9 +448,8 @@ a {
             flex-direction: row;
             justify-content: center;
         }
+
             .work-image {
-                display: flex;
-                flex-direction: row;
                 width: 40%;
             }
             .work-text {
@@ -479,6 +478,21 @@ a {
                     font-size: 16px;
                     font-weight: light;
                 }
+
+        .breadbook-column {
+            display: flex;
+            flex-direction: column;
+            max-width: 40%;
+        }
+        .breadbook-row {
+            display: flex;
+            flex-direction: row
+        }
+
+        .breadbook-image {
+            max-width: 50%;
+        }
+
     .footer {
         display: flex;
         flex-direction: column;
