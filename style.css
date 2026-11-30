@@ -121,9 +121,7 @@ a {
         flex-direction: column;
     }
             .work-image {
-                display: flex;
-                flex-direction: row;
-                width: 100%;
+                max-width: 100%;
                 height: inherit;
             }
             .work-image-gallery-container {
