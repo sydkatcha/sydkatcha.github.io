@@ -85,7 +85,7 @@ a {
 .page-title {
     color: whitesmoke;
     font-weight: 800;
-    font-size: 48px;
+    font-size: 42px;
 }
 
 .art-design {
@@ -119,6 +119,7 @@ a {
     .work {
         display:flex;
         flex-direction: column;
+        align-items: center;
     }
             .work-image {
                 max-width: 100%;
@@ -154,8 +155,19 @@ a {
                     font-size: 13px;
                     font-weight: light;
                 }
+    .about-image {
+        max-width: 50%;
+    }
 
-
+.text-color-bloodorange{
+    color: #670302;
+}
+.text-color-lightblue {
+    color: #869DA7;
+}
+.text-color-darkpurple {
+    color: #262767;
+}
 
 .background-orange {
     background-color: #AC492E;
@@ -293,6 +305,19 @@ a {
                 font-weight: bolder;
                 color: #7C6F0F;
             }
+
+    .page-title-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 1rem;
+    }
+
+    .page-title {
+        color: whitesmoke;
+        font-weight: 800;
+        font-size: 50px;
+    }
 
     .block-columns {
         display: flex;
@@ -450,6 +475,11 @@ a {
             .work-image {
                 width: 40%;
             }
+
+            .work-image-disappear {
+                display: none;
+            }
+
             .work-text {
                 display: flex;
                 flex-direction: column;
@@ -491,6 +521,10 @@ a {
             max-width: 50%;
         }
 
+    .about-image {
+        max-width: 25%;
+    }
+
     .footer {
         display: flex;
         flex-direction: column;
@@ -502,6 +536,7 @@ a {
         display: flex;
         flex-direction: column;
         align-items: center;
+        gap: 1rem;
     }
     .footer-socials-container {
         display: flex;
