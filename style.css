@@ -467,7 +467,7 @@ a {
             flex-direction: row;
             justify-content: center;
             width: 100%;
-            height: auto;
+            max-height: 40rem;
         }
         .home-work {
             display: flex;
@@ -476,6 +476,7 @@ a {
         }
             .work-image {
                 width: 40%;
+                max-height: 100%;
             }
             .work-text {
                 display: flex;
@@ -485,6 +486,7 @@ a {
                 padding: 4rem;
                 gap: 1rem;
                 width: 60%;
+                height: 100%;
             }
                 .work-text-title {
                     font-size: 32px;
