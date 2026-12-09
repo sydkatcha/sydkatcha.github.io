@@ -468,6 +468,7 @@ a {
             justify-content: center;
             width: 100%;
             max-height: 40rem;
+            align-items: stretch;
         }
         .home-work {
             display: flex;
@@ -486,7 +487,6 @@ a {
                 padding: 4rem;
                 gap: 1rem;
                 width: 60%;
-                height: 100%;
             }
                 .work-text-title {
                     font-size: 32px;
@@ -509,7 +509,7 @@ a {
         .breadbook-column {
             display: flex;
             flex-direction: column;
-            max-width: 40%;
+            max-width: 50%;
         }
         .breadbook-row {
             display: flex;
